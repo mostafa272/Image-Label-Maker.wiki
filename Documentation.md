@@ -2,8 +2,8 @@ The Image Label Maker is a simple plugin to merge images together and creates a 
                                   
 In admin panel, you can control:
 
-**1) access level for authorized users or all visitors **                          
-**2) uploading images size **            
+**1) access level for authorized users or all visitors**                          
+**2) uploading images size**            
 **3) asking question to prevent bots**            
 **4) storing time for created images**                          
                                              
@@ -23,7 +23,7 @@ The name of output images are created randomly to prevent any conflict.
                                      
 To use this plugin, after activation of the plugin, you should place [image_label_maker_form] shortcode in your posts.
                                    
-**Installation **                              
+**Installation**                              
                                              
 Upload the Image Label Maker plugin to your blog, Activate it.Then place [image_label_maker_form] shortcode in your posts to load it.                                             
 
